@@ -1,0 +1,120 @@
+/* ====== Base Styles ====== */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* ====== Header ====== */
+header {
+    background-image: linear-gradient(green, rgb(14, 178, 14));
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+header span {
+    font-size: 1rem;
+    margin-top: 0.3rem;
+}
+
+/* ====== Main ====== */
+main {
+    margin: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
+/* Upload Container */
+.upload-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.upload-box {
+    width: 300px;
+    height: 300px;
+    border: 3px dashed #00ff88;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    border-color: #00ffaa;
+    box-shadow: 0 0 20px #00ffaa;
+    transform: scale(1.03);
+}
+
+.upload-text {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.upload-subtext {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.upload-btn {
+    padding: 0.7rem 2rem;
+    background: linear-gradient(45deg, #00ff88, #00ffaa);
+    border: none;
+    border-radius: 20px;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00ffaa;
+}
+
+footer {
+    background-image: linear-gradient(green, rgb(14, 178, 14));
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    margin: 1rem;
+}
+
+footer span {
+    font-weight: bold;
+}
+
+footer p {
+    margin: 0.3rem 0 0 0;
+    font-size: 0.9rem;
+}
