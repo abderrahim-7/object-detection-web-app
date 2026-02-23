@@ -6,7 +6,7 @@ from centerAndRadius import centerAndRadiusPosition
 from centerAndRadius import BallScore
     
 # 1. Loading the image
-image = cv2.imread("images/5.png")
+image = cv2.imread("images/11.png")
 
 if image is None:
     raise ValueError('image not found')
@@ -41,14 +41,14 @@ best_idx = None
 best_score = -1
 
 for i in ball_indices:
-    score = BallScore(boxes[i].int().tolist(), scores[i])
+    score = BallScore(boxes[i], scores[i])
 
     if score > best_score:
         best_score = score
         best_idx = i
 
 # 7. Finding the ball coordinates and drawing the circle
-x1, y1, x2, y2 = boxes[best_idx].int().tolist()
+x1, y1, x2, y2 = boxes[best_idx]
 
 cx,cy,radius = centerAndRadiusPosition(x1, y1, x2, y2)
 cv2.circle(image, (cx, cy), radius, (255, 0, 0), 2)
